@@ -1,15 +1,16 @@
-# Ligando um Led com Raspberry 
+# Introdução
 
-Este tutorial vai permitir fazer os primeiros testes no raspbarry e entender o processo de compilar e executar um código em C que controla um desejado pino. O código 
+Este tutorial vai permitir fazer os primeiros testes no raspbarry, entender o processo de compilar e executar um código em C que controlar um desejado pino. O código a seguir, usa a biblioteca *WirinPi.h* como interface GPIO para realizar a comunicação com GPIO 15.  
 
-```
+```C
 #include <wiringPi.h>
 #include <stdio.h>
 
 #define LedPin 16 // GPIO 15
  
 int main(void) {
-        if(wiringPiSetup() == -1) { //Quando a inicialização do wiringPi falha uma mensagem é apresentada
+        if(wiringPiSetup() == -1) { //Quando a inicialização do wiringPi falha 
+                // uma mensagem é apresentada
                 printf("Setup do wiringPi falhou!\n");
                 return -1;
         }
@@ -29,6 +30,7 @@ int main(void) {
 ```
 
 
-# Referência 
+# Referências 
 * Fazendo um led piscar, http://www.admfactory.com/blinking-led-on-raspberry-pi-using-c/
 * Pinagem do raspberry, https://pinout.xyz/pinout/wiringpi
+* WirinPi, http://wiringpi.com/
