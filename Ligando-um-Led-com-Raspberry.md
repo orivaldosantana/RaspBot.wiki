@@ -1,12 +1,22 @@
 # Introdução
 
-Este tutorial vai permitir fazer os primeiros testes no raspbarry, entender o processo de compilar e executar um código em C que controlar um desejado pino. O código a seguir, usa a biblioteca *WirinPi.h* como interface GPIO para realizar a comunicação com GPIO 15.  
+Este tutorial vai permitir fazer os primeiros testes no raspbarry, entender o processo de compilar e executar um código em C que controlar um desejado pino. O código a seguir, usa a biblioteca *WirinPi.h* como interface GPIO para realizar a comunicação com GPIO 15. A equivalência entre os pinos no hardware (placa) e os identificadores usados pela *WiringPi* pode ser vista no link a seguir:  
+* https://pinout.xyz/pinout/wiringpi 
+
+
+# Montagem 
+
+Ilustração da montagem em Fritzing: 
+
+![Montagem e protoboard](http://www.admfactory.com/wp-content/uploads/2017/03/BlinkingLED08.png)
+
+# Exemplo de Código 
 
 ```C
 #include <wiringPi.h>
 #include <stdio.h>
 
-#define LedPin 16 // GPIO 15
+#define LedPin 0 // Pin 11 - WiringPi 0 - BCM 17 - GPIO 17
  
 int main(void) {
         if(wiringPiSetup() == -1) { //Quando a inicialização do wiringPi falha 
@@ -26,9 +36,18 @@ int main(void) {
         }
         return 0;
 }
+```
+# Executando 
 
+Compilando 
+```
+ gcc teste_led.c -o led -lwiringPi
 ```
 
+Executando 
+```
+sudo ./led 
+```
 
 # Referências 
 * Fazendo um led piscar, http://www.admfactory.com/blinking-led-on-raspberry-pi-using-c/
