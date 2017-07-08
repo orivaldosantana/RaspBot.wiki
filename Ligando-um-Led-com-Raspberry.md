@@ -10,8 +10,14 @@ Ilustração da montagem em Fritzing:
 
 ![Montagem em protoboard](http://www.admfactory.com/wp-content/uploads/2017/03/BlinkingLED08.png)
 
-Montagem real: 
-![Montagem em protoboard](https://goo.gl/photos/hQMo2SB4yGaAMfZf8)
+Fotos 
+* Montagem em protoboard com o led aceso, https://goo.gl/photos/6rC8bYBcSoov21kW7 
+* Montagem em protoboard com o led apagado, https://goo.gl/photos/hQMo2SB4yGaAMfZf8
+
+Video do funcionamento
+* https://goo.gl/photos/XCeyUBVL1agsjkpbA
+
+
 # Exemplo de Código 
 
 ```C
