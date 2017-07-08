@@ -8,8 +8,10 @@ Este tutorial vai permitir fazer os primeiros testes no raspbarry, entender o pr
 
 Ilustração da montagem em Fritzing: 
 
-![Montagem e protoboard](http://www.admfactory.com/wp-content/uploads/2017/03/BlinkingLED08.png)
+![Montagem em protoboard](http://www.admfactory.com/wp-content/uploads/2017/03/BlinkingLED08.png)
 
+Montagem real: 
+![Montagem em protoboard](https://goo.gl/photos/hQMo2SB4yGaAMfZf8)
 # Exemplo de Código 
 
 ```C
