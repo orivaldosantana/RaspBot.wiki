@@ -1,6 +1,6 @@
 # Introdução
 
-Este tutorial vai permitir fazer os primeiros testes no raspbarry, entender o processo de compilar e executar um código em C que controlar um desejado pino. O código a seguir, usa a biblioteca *WirinPi.h* como interface GPIO para realizar a comunicação com GPIO 15. A equivalência entre os pinos no hardware (placa) e os identificadores usados pela *WiringPi* pode ser vista no link a seguir:  
+Este tutorial apresenta um exemplo simples de como usa programação em C no raspbarry, o processo de compilar e executar um código que controla um desejado pino. O código a seguir, usa a biblioteca *WirinPi.h* como interface GPIO para realizar a comunicação com GPIO 15. A equivalência entre os pinos no hardware (placa) e os identificadores usados pela *WiringPi* pode ser vista no link a seguir:  
 * https://pinout.xyz/pinout/wiringpi 
 
 
