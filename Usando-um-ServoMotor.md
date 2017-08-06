@@ -1,16 +1,5 @@
 # Usando um ServoMotor 
 
-## Introdução 
-
-Teste de um servomotor com código em C usando a biblioteca "wiringPi.h". 
-
-## Montagem 
-
-![Montagem no Fritzing](http://www.toptechboy.com/wp-content/uploads/2015/06/Raspberry-Pi-Servo1.jpg)
-
-Ligação:
-* Pino 12 do Raspberry Pi 3 (BCM 18, PWM0): Sinal do servo;  
-
 ## Código 
 
 ```C
@@ -30,11 +19,11 @@ int main(void) {
         int minValue = 23; 
 	int v = minValue; 
 	int maxValue = 123; 
-        softPwmCreate(ServoPin,minValue,maxValue);
+        softPwmCreate(ServoPin,0,maxValue);
         pinMode(ServoPin, PWM_OUTPUT);
 	pwmSetMode(PWM_MODE_MS); 
 	pwmSetClock(384); //clock at 50kHz (20us tick)
-	 
+	pwmSetRange(1000); //range at 1000 ticks (20ms)
     
         while(1) {
                 if (v > maxValue) {
@@ -48,9 +37,6 @@ int main(void) {
         return 0;
 }
 ```
-
-Dos valores testados para a função `pwmWrite`, os que geram movimentos mais estáveis estão entre 23 e 123.  
-
 ## Referências
 
 * Led RGB no Raspberry, http://www.admfactory.com/rgb-led-on-raspberry-pi-using-c/
