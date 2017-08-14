@@ -1,6 +1,10 @@
-# Usando um ServoMotor 
+# Introdução
 
-## Código 
+Este tutorial explica como fazer um teste de funcionamento de um servo motor. A biblioteca `wiringPi.h` e a `softPwm.h` são usadas para interagir com o hardware. 
+
+# Montagem 
+
+# Código 
 
 ```C
 #include <wiringPi.h>
@@ -19,7 +23,7 @@ int main(void) {
         int minValue = 23; 
 	int v = minValue; 
 	int maxValue = 123; 
-        softPwmCreate(ServoPin,0,maxValue);
+        softPwmCreate(ServoPin,minValue,maxValue);
         pinMode(ServoPin, PWM_OUTPUT);
 	pwmSetMode(PWM_MODE_MS); 
 	pwmSetClock(384); //clock at 50kHz (20us tick)
@@ -37,7 +41,20 @@ int main(void) {
         return 0;
 }
 ```
-## Referências
+
+# Executando 
+
+Compilando: 
+```
+gcc servo_pwm.c -o servo -lwiringPi
+```
+
+Executando: 
+```
+ sudo ./servo
+```
+
+# Referências
 
 * Led RGB no Raspberry, http://www.admfactory.com/rgb-led-on-raspberry-pi-using-c/
 * Pinagem do Raspberry, https://pinout.xyz/pinout/wiringpi 
