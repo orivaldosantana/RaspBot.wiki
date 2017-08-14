@@ -46,7 +46,7 @@ int main(void) {
 
 Compilando: 
 ```
-gcc servo_pwm.c -o servo -lwiringPi
+gcc servo_pwm.c -o servo -lwiringPi  -lpthread
 ```
 
 Executando: 
